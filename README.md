@@ -14,7 +14,7 @@ PO3 Playbook is a live study site for people new to futures trading: 8 modules, 
 
 ## The code in this repo
 
-[`lib/quant`](lib/quant) powers the analytics view above. I built it without a statistics library, so every formula is readable and tested.
+[`lib/quant`](lib/quant) powers the analytics view above. It uses no statistics library, so every formula is there to read, and the tests check them against known values.
 
 | File | What it does |
 | --- | --- |
